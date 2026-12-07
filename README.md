@@ -4,7 +4,7 @@ Kelompok 6
 
 Nama Anggota:
 Ayu Kamila
-Ammadhita Aurelia Putru
+Ammadhita Aurelia Putri
 Davina Shafa Malika
 Bella Safana Azzahra
 Andini Aida Ramadhani
