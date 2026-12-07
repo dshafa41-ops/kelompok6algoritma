@@ -18,3 +18,8 @@ Ghina Tsawab
 • Selection Sort: Membagi array menjadi bagian kiri yang sudah terurut dan bagian kanan yang belum terurut. Pada setiap iterasi, program mencari posisi angka terkecil (min_position) di sisa bagian yang belum terurut, lalu menukarnya langsung ke posisi terdepan pada bagian tersebut.
 • Quick Sort: Memilih satu angka patokan (pivot) secara acak (rand()) untuk memisahkan array menjadi dua bagian, yaitu elemen yang lebih kecil atau sama dengan pivot di sebelah kiri dan elemen yang lebih besar di sebelah kanan. Proses pembagian ini kemudian diulang secara rekursif pada kedua sisi hingga seluruh angka terurut.
 
+3. GRAFIK PERBANDINGAN HASIL PENGUJIAN
+
+<img width="1024" height="768" alt="grafik_waktu_eksekusi png" src="https://github.com/user-attachments/assets/bb496d38-53e0-4fac-94ca-a0609a5d7f7d" />
+
+<img width="1024" height="768" alt="grafik_penggunaan_memori png" src="https://github.com/user-attachments/assets/2b4e836e-227b-47e2-8502-6cba2df07616" />
